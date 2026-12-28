@@ -28,6 +28,9 @@ AI image and voice pipelines · subtitle and audio QC
 
 - [ai-video-agent-skills](https://github.com/adityadhodad012-ui/ai-video-agent-skills)
   — Agent Skills pack for AI video work
+- [animation-agent-skills](https://github.com/adityadhodad012-ui/animation-agent-skills)
+  — Agent Skills for 3D & 2D animation: three.js, Blender, camera/lighting,
+  lip-sync, parallax
 - [ffmpeg-mcp-server](https://github.com/adityadhodad012-ui/ffmpeg-mcp-server)
   — safe ffmpeg tools for AI assistants over MCP
 - [hinglish-subtitle-toolkit](https://github.com/adityadhodad012-ui/hinglish-subtitle-toolkit)
