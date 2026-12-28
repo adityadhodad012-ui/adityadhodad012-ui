@@ -22,6 +22,10 @@ AI image and voice pipelines · subtitle and audio QC
 
 ## Projects
 
+- [creator-toolkit-app](https://github.com/adityadhodad012-ui/creator-toolkit-app)
+  — free web app: subtitle cleaner, Hindi TTS prep, thumbnail checker,
+  duration estimator ([live app](https://adityadhodad012-ui.github.io/creator-toolkit-app/))
+
 - [ai-video-agent-skills](https://github.com/adityadhodad012-ui/ai-video-agent-skills)
   — Agent Skills pack for AI video work
 - [ffmpeg-mcp-server](https://github.com/adityadhodad012-ui/ffmpeg-mcp-server)
