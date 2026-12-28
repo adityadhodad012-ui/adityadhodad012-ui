@@ -1,0 +1,36 @@
+# Adi Dhodad
+
+AI video and automation builder from Pune, India. I build practical tools
+for creators: agent skills, MCP servers, and ffmpeg pipelines that turn
+repetitive video work into one command.
+
+## What I build
+
+- **Agent Skills** — reusable `SKILL.md` packs that teach coding agents
+  (Claude Code, Codex, Cursor) how to do real video tasks correctly:
+  ffmpeg editing, Shorts captions, thumbnail QC, Hindi TTS prep.
+- **MCP servers** — small, safe Model Context Protocol servers that give
+  AI assistants real tools (probe, trim, compress, loudness-normalize,
+  vertical reframe) instead of guessing shell commands.
+- **Creator automation** — Python and JavaScript utilities for subtitles,
+  Hinglish text cleanup, and Telegram/creator workflows.
+
+## Skills
+
+Python · JavaScript · ffmpeg · AI agents · MCP · Cloudflare Workers ·
+AI image and voice pipelines · subtitle and audio QC
+
+## Projects
+
+- [ai-video-agent-skills](https://github.com/adityadhodad012-ui/ai-video-agent-skills)
+  — Agent Skills pack for AI video work
+- [ffmpeg-mcp-server](https://github.com/adityadhodad012-ui/ffmpeg-mcp-server)
+  — safe ffmpeg tools for AI assistants over MCP
+- [hinglish-subtitle-toolkit](https://github.com/adityadhodad012-ui/hinglish-subtitle-toolkit)
+  — SRT cleanup, Hindi TTS text prep, Devanagari checks
+
+## Approach
+
+Find a real problem creators hit every day, check why existing tools fall
+short, and ship a small tool that solves exactly that — tested, documented,
+and free to use.
