@@ -36,6 +36,12 @@ AI image and voice pipelines · subtitle and audio QC
 - [hinglish-subtitle-toolkit](https://github.com/adityadhodad012-ui/hinglish-subtitle-toolkit)
   — SRT cleanup, Hindi TTS text prep, Devanagari checks
 
+## Guides
+
+- [Kiwi RuPay credit card guide](https://adityadhodad012-ui.github.io/creator-toolkit-app/kiwi-referral-code.html)
+  — referral code ALEXK3 (₹100 joining bonus), 1.5% UPI cashback explained,
+  free vs Neon plan cashback calculator
+
 ## Approach
 
 Find a real problem creators hit every day, check why existing tools fall
